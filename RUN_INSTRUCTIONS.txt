@@ -1,0 +1,5 @@
+
+1) Build backend jar: (from backend/) ./gradlew bootJar
+2) Start docker compose: docker compose up --build
+3) Backend: http://localhost:8080
+4) Kibana: http://localhost:5601
